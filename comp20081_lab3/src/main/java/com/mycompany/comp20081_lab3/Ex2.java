@@ -12,15 +12,24 @@ package com.mycompany.comp20081_lab3;
 import java.util.Scanner;
 
 public class Ex2 {
-    int[] myArray = new int[5];
-    Scanner userIn = new Scanner(System.in);
     
-    System.out.println("Enter integer value for first element:")
-    int firstElement = userIn.nextInt();
-    myArray[0] = firstElement;
+    public static void main(String[] args) {
+        int[] myArray = new int[5];
+        Scanner userIn = new Scanner(System.in);
     
-    for (int i = 0; i < 6; i++) {
-    myArray[i]
-}
+        System.out.println("Enter integer value for first element:");
+        int firstElement = userIn.nextInt();
+        myArray[0] = firstElement;
+        myArray[1] = 12;
+        myArray[2] = 14;
+        myArray[3] = 16;
+        myArray[4] = 18;
+        
+        for (int i = 0; i < 5; i++) {
+            System.out.print(i + " ");
+            System.out.println(myArray[i]);
+        }
+
+    }
     
 }
