@@ -14,18 +14,18 @@ import java.util.Vector; //allows us to use vectors in Java
 public class Ex1 {
 
     public static void main(String[] args) {
-        Vector<String> mammals = new Vector<String>();
-        mammals.add("Dog");
+        Vector<String> mammals = new Vector<String>(); //declare new vector string object
+        mammals.add("Dog"); //add elements to the vector
         mammals.add("Horse");
-        mammals.add(1, "Cat");
+        mammals.add(1, "Cat"); //add element in index 1 in the vector
         
-        System.out.println(mammals);
+        System.out.println(mammals); //output the vector
         
-        Vector<String> animals = new Vector<String>();
-        animals.add("Crocodile");
-        animals.addAll(mammals);
+        Vector<String> animals = new Vector<String>(); //create new vector string object
+        animals.add("Crocodile"); //add elements to the vector
+        animals.addAll(mammals); //add the vector mammals to the vector animals
         
-        System.out.println(animals);
+        System.out.println(animals); //output the vector
     }
     
 }
