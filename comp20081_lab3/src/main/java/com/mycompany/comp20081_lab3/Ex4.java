@@ -13,7 +13,7 @@ import java.util.Stack; //allows us to use stacks
 public class Ex4 {
     
     public static void main(String[] args) {
-        Stack<String> animals = new Stack<String>(); //create new stack
+        Stack<String> animals = new Stack(); //create new stack
         animals.push("Dog"); //add elements to the stack
         animals.push("Horse");
         animals.push("Cat");
